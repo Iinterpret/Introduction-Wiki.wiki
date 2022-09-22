@@ -1,0 +1,3 @@
+## Brainstorming/Ideas 
+
+### Feel free to add/Recommend tech stacks ect... 
